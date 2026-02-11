@@ -1,0 +1,15 @@
+.app{
+    width: 100%;
+    display: grid;
+    grid-template-rows: auto  auto auto 3fr 2fr auto;
+    background-color: #CFE7F8;
+    height: calc(100vh - 2rem);
+    padding: 1rem 1rem;
+}
+
+.content{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-gap: 0.5rem;
+    
+}

@@ -1,0 +1,44 @@
+.homepage{
+    width: 100%;
+    display: grid;
+    grid-template-rows: auto auto 1fr auto;
+    background-color: #CFE7F8;
+    height: calc(100vh - 2rem);
+    padding: 1rem 2rem;
+}
+
+.content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.content h2{
+    font-size: 2.7rem;
+    color: #33343B;
+}
+
+.content h3{
+    font-size: 1.7rem;
+    font-style: italic;
+    color: #33343B;
+
+}
+
+.content a:link, a:visited{
+  display: flex;
+  justify-content: center;
+  text-decoration: none;
+  background-color: #92AAD1;
+  color: white;
+  font-size: 1.5rem;
+  font-weight: 500;
+  padding: 1rem;
+  border-radius: 5px;
+}
+
+.content a:hover{
+ opacity: 0.8;
+}

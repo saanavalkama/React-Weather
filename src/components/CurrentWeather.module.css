@@ -1,0 +1,23 @@
+.current{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    align-items: center;
+    justify-content: center;
+    grid-gap: 1rem;
+}
+
+.current span{
+    display: block;
+}
+
+.content{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.current h4{
+    font-size: 1.3rem;
+    font-weight: 300;
+}

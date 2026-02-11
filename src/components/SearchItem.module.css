@@ -1,0 +1,11 @@
+.item{
+  background-color: #fff;
+  padding: 0.5rem;
+  margin: 1px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.item p{
+  font-size: 1.5rem;
+}

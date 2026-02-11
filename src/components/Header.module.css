@@ -1,0 +1,19 @@
+.header{
+  background-color: #1e3a8a;
+  height: 5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center; 
+  border-radius: 5px;
+  padding:1rem;
+  width: 100%;
+  position: relative;
+}
+
+.header h1{
+  font-weight: 400;
+  color: white;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
